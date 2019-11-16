@@ -12,3 +12,4 @@ Right links are links to the code.
 4. [Loops](https://www.hackerrank.com/challenges/python-loops/problem) | [Loops.py](https://github.com/ivymorenomt/HackerrankPython/blob/master/Introduction/Loops.py)
 5. [Write a Function](https://www.hackerrank.com/challenges/write-a-function/problem) | [WriteAFunction.py](https://github.com/ivymorenomt/HackerrankPython/blob/master/Introduction/WriteAFunction.py)
 6. [Print Function](https://www.hackerrank.com/challenges/python-print/problem) | [PrintFunction.py](https://github.com/ivymorenomt/HackerrankPython/blob/master/Introduction/PrintFunction.py)
+7. [List Comprehensions](https://www.hackerrank.com/challenges/list-comprehensions/problem) | [ListComprehension.py](https://github.com/ivymorenomt/HackerrankPython/blob/master/Basic%20Data%20Types/ListComprehension.py)
